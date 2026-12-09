@@ -1,0 +1,7 @@
+// Code 1: (Declarations)
+
+int x;
+float y;
+int a;
+x = 10;
+y = 5.5;

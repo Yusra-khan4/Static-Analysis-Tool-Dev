@@ -1,0 +1,55 @@
+--- STATIC ANALYSIS REPORT ---
+Generated for analysis session
+==============================
+
+1. TOKENS DETECTED:
+KEYWORD: int (Line 1)
+IDENTIFIER: score (Line 1)
+SYMBOL: ; (Line 1)
+KEYWORD: int (Line 2)
+IDENTIFIER: pass (Line 2)
+SYMBOL: ; (Line 2)
+IDENTIFIER: score (Line 3)
+OPERATOR: = (Line 3)
+NUMBER: 85 (Line 3)
+SYMBOL: ; (Line 3)
+KEYWORD: if (Line 4)
+SYMBOL: ( (Line 4)
+IDENTIFIER: score (Line 4)
+OPERATOR: > (Line 4)
+NUMBER: 50 (Line 4)
+SYMBOL: ) (Line 4)
+SYMBOL: { (Line 4)
+IDENTIFIER: pass (Line 5)
+OPERATOR: = (Line 5)
+NUMBER: 1 (Line 5)
+SYMBOL: ; (Line 5)
+SYMBOL: } (Line 6)
+KEYWORD: return (Line 7)
+IDENTIFIER: pass (Line 7)
+SYMBOL: ; (Line 7)
+
+2. SYNTAX STATUS:
+PASSED
+
+3. SEMANTIC ISSUES:
+None
+
+4. QUALITY WARNINGS:
+None
+
+5. ABSTRACT SYNTAX TREE:
+└── PROGRAM ()
+  └── DECLARATION (score)
+  └── DECLARATION (pass)
+  └── ASSIGNMENT (score)
+    └── VALUE (85)
+  └── IF_STATEMENT ()
+    └── EXPRESSION (>)
+      └── VALUE (score)
+      └── VALUE (50)
+    └── BLOCK ()
+      └── ASSIGNMENT (pass)
+        └── VALUE (1)
+  └── RETURN ()
+    └── VALUE (pass)

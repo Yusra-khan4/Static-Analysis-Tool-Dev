@@ -1,0 +1,105 @@
+--- STATIC ANALYSIS REPORT ---
+Generated for analysis session
+==============================
+
+1. TOKENS DETECTED:
+KEYWORD: int (Line 1)
+IDENTIFIER: health (Line 1)
+SYMBOL: ; (Line 1)
+KEYWORD: int (Line 2)
+IDENTIFIER: alive (Line 2)
+SYMBOL: ; (Line 2)
+IDENTIFIER: health (Line 3)
+OPERATOR: = (Line 3)
+NUMBER: 100 (Line 3)
+SYMBOL: ; (Line 3)
+KEYWORD: if (Line 4)
+SYMBOL: ( (Line 4)
+IDENTIFIER: health (Line 4)
+OPERATOR: > (Line 4)
+NUMBER: 0 (Line 4)
+SYMBOL: ) (Line 4)
+SYMBOL: { (Line 4)
+IDENTIFIER: alive (Line 5)
+OPERATOR: = (Line 5)
+NUMBER: 1 (Line 5)
+SYMBOL: ; (Line 5)
+KEYWORD: return (Line 6)
+IDENTIFIER: alive (Line 6)
+SYMBOL: ; (Line 6)
+IDENTIFIER: health (Line 7)
+OPERATOR: = (Line 7)
+NUMBER: 0 (Line 7)
+SYMBOL: ; (Line 7)
+OPERATOR: / (Line 7)
+OPERATOR: / (Line 7)
+IDENTIFIER: This (Line 7)
+IDENTIFIER: is (Line 7)
+IDENTIFIER: unreachable (Line 7)
+SYMBOL: } (Line 8)
+KEYWORD: int (Line 9)
+IDENTIFIER: result (Line 9)
+SYMBOL: ; (Line 9)
+IDENTIFIER: result (Line 10)
+OPERATOR: = (Line 10)
+IDENTIFIER: alive (Line 10)
+OPERATOR: + (Line 10)
+IDENTIFIER: armor (Line 10)
+SYMBOL: ; (Line 10)
+OPERATOR: / (Line 10)
+OPERATOR: / (Line 10)
+IDENTIFIER: armor (Line 10)
+IDENTIFIER: is (Line 10)
+IDENTIFIER: undeclared (Line 10)
+
+2. SYNTAX STATUS:
+FAILED
+Syntax Error: Unexpected / at line 7
+Syntax Error: Unexpected / at line 7
+Syntax Error: Unexpected / at line 10
+Syntax Error: Unexpected / at line 10
+
+3. SEMANTIC ISSUES:
+ERROR: Unreachable code detected after return at line 6
+ERROR: Undeclared variable 'This' at line 7
+ERROR: Undeclared variable 'is' at line 0
+ERROR: Undeclared variable 'unreachable' at line 7
+ERROR: Undeclared variable '}' at line 0
+ERROR: Undeclared variable 'armor' at line 0
+ERROR: Undeclared variable 'armor' at line 10
+ERROR: Undeclared variable 'is' at line 0
+ERROR: Undeclared variable 'undeclared' at line 10
+
+4. QUALITY WARNINGS:
+None
+
+5. ABSTRACT SYNTAX TREE:
+└── PROGRAM ()
+  └── DECLARATION (health)
+  └── DECLARATION (alive)
+  └── ASSIGNMENT (health)
+    └── VALUE (100)
+  └── IF_STATEMENT ()
+    └── EXPRESSION (>)
+      └── VALUE (health)
+      └── VALUE (0)
+    └── BLOCK ()
+      └── ASSIGNMENT (alive)
+        └── VALUE (1)
+      └── RETURN ()
+        └── VALUE (alive)
+      └── ASSIGNMENT (health)
+        └── VALUE (0)
+      └── ASSIGNMENT (This)
+        └── VALUE (is)
+      └── ASSIGNMENT (unreachable)
+        └── VALUE (})
+      └── DECLARATION (result)
+      └── ASSIGNMENT (result)
+        └── EXPRESSION (+)
+          └── VALUE (alive)
+          └── VALUE (armor)
+      └── ASSIGNMENT (armor)
+        └── VALUE (is)
+      └── ASSIGNMENT (undeclared)
+        └── VALUE (None)

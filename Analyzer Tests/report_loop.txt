@@ -1,0 +1,75 @@
+--- STATIC ANALYSIS REPORT ---
+Generated for analysis session
+==============================
+
+1. TOKENS DETECTED:
+KEYWORD: int (Line 1)
+IDENTIFIER: counter (Line 1)
+SYMBOL: ; (Line 1)
+KEYWORD: int (Line 2)
+IDENTIFIER: total (Line 2)
+SYMBOL: ; (Line 2)
+IDENTIFIER: counter (Line 3)
+OPERATOR: = (Line 3)
+NUMBER: 0 (Line 3)
+SYMBOL: ; (Line 3)
+IDENTIFIER: total (Line 4)
+OPERATOR: = (Line 4)
+NUMBER: 0 (Line 4)
+SYMBOL: ; (Line 4)
+KEYWORD: while (Line 5)
+SYMBOL: ( (Line 5)
+IDENTIFIER: counter (Line 5)
+OPERATOR: < (Line 5)
+NUMBER: 10 (Line 5)
+SYMBOL: ) (Line 5)
+SYMBOL: { (Line 5)
+IDENTIFIER: total (Line 6)
+OPERATOR: = (Line 6)
+IDENTIFIER: total (Line 6)
+OPERATOR: + (Line 6)
+NUMBER: 5 (Line 6)
+SYMBOL: ; (Line 6)
+IDENTIFIER: counter (Line 7)
+OPERATOR: = (Line 7)
+IDENTIFIER: counter (Line 7)
+OPERATOR: + (Line 7)
+NUMBER: 1 (Line 7)
+SYMBOL: ; (Line 7)
+SYMBOL: } (Line 8)
+KEYWORD: return (Line 9)
+IDENTIFIER: total (Line 9)
+SYMBOL: ; (Line 9)
+
+2. SYNTAX STATUS:
+PASSED
+
+3. SEMANTIC ISSUES:
+None
+
+4. QUALITY WARNINGS:
+None
+
+5. ABSTRACT SYNTAX TREE:
+└── PROGRAM ()
+  └── DECLARATION (counter)
+  └── DECLARATION (total)
+  └── ASSIGNMENT (counter)
+    └── VALUE (0)
+  └── ASSIGNMENT (total)
+    └── VALUE (0)
+  └── WHILE_STATEMENT ()
+    └── EXPRESSION (<)
+      └── VALUE (counter)
+      └── VALUE (10)
+    └── BLOCK ()
+      └── ASSIGNMENT (total)
+        └── EXPRESSION (+)
+          └── VALUE (total)
+          └── VALUE (5)
+      └── ASSIGNMENT (counter)
+        └── EXPRESSION (+)
+          └── VALUE (counter)
+          └── VALUE (1)
+  └── RETURN ()
+    └── VALUE (total)

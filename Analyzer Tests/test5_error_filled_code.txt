@@ -1,0 +1,39 @@
+// Code 5: (Full Implementation Code)
+
+int health;
+int mana;
+float x;
+
+health = 100;
+mana = 50;
+
+// Quality Warning: Variable name 'i' is too short
+int i;
+i = 0;
+
+if (health > 0) {
+    mana = mana - 10;
+    
+    // Semantic Error: 'stamina' is undeclared
+    stamina = 20; 
+    
+    return health;
+
+    // Semantic Error: Unreachable code detected
+    health = health + 10;
+}
+
+while (i < 5) {
+    i = i + 1;
+    // Semantic Error: 'total' is undeclared
+    total = total + i;
+}
+
+// Syntax Error: Missing semicolon (Parser will catch this)
+int errorVar
+
+// Semantic Error: Redeclaration of variable 'x'
+float x;
+
+// Final check: 'mana' was used, but 'x' was never used
+return health;

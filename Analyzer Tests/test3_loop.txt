@@ -1,0 +1,11 @@
+// Code 3: (Loop Structure)
+
+int counter;
+int total;
+counter = 0;
+total = 0;
+while (counter < 10) {
+    total = total + 5;
+    counter = counter + 1;
+}
+return total;

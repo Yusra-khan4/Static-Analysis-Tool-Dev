@@ -1,0 +1,44 @@
+--- STATIC ANALYSIS REPORT ---
+Generated for analysis session
+==============================
+
+1. TOKENS DETECTED:
+KEYWORD: int (Line 1)
+IDENTIFIER: x (Line 1)
+SYMBOL: ; (Line 1)
+KEYWORD: float (Line 2)
+IDENTIFIER: y (Line 2)
+SYMBOL: ; (Line 2)
+KEYWORD: int (Line 3)
+IDENTIFIER: a (Line 3)
+SYMBOL: ; (Line 3)
+IDENTIFIER: x (Line 4)
+OPERATOR: = (Line 4)
+NUMBER: 10 (Line 4)
+SYMBOL: ; (Line 4)
+IDENTIFIER: y (Line 5)
+OPERATOR: = (Line 5)
+NUMBER: 5.5 (Line 5)
+SYMBOL: ; (Line 5)
+
+2. SYNTAX STATUS:
+PASSED
+
+3. SEMANTIC ISSUES:
+None
+
+4. QUALITY WARNINGS:
+WARNING (Line 1): Variable name 'x' is too short.
+WARNING (Line 2): Variable name 'y' is too short.
+WARNING (Line 3): Variable name 'a' is too short.
+WARNING: Variable 'a' declared but never used.
+
+5. ABSTRACT SYNTAX TREE:
+└── PROGRAM ()
+  └── DECLARATION (x)
+  └── DECLARATION (y)
+  └── DECLARATION (a)
+  └── ASSIGNMENT (x)
+    └── VALUE (10)
+  └── ASSIGNMENT (y)
+    └── VALUE (5.5)

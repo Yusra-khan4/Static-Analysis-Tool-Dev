@@ -1,0 +1,12 @@
+// Code 4: (Advanced Testing)
+
+int health;
+int alive;
+health = 100;
+if (health > 0) {
+    alive = 1;
+    return alive;
+    health = 0; // This is unreachable!
+}
+int result;
+result = alive + armor; // 'armor' is undeclared!

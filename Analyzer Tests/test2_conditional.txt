@@ -1,0 +1,9 @@
+// Code 2: (Conditional Statement)
+
+int score;
+int pass;
+score = 85;
+if (score > 50) {
+    pass = 1;
+}
+return pass;
